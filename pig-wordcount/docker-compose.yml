@@ -1,0 +1,8 @@
+services:
+  pig:
+    build: .
+    volumes:
+      - ./data:/input
+      - ./scripts:/scripts
+      - ./output:/output
+    command: pig -x local /scripts/wordcount.pig
